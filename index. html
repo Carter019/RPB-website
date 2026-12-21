@@ -9,77 +9,97 @@
 <style>
 * {
 box-sizing: border-box;
+margin: 0;
+padding: 0;
 }
 
 body {
-margin: 0;
 font-family: Arial, sans-serif;
-background: #101820;
+background: #101010;
 color: white;
+line-height: 1.6;
 }
 
 header {
-background: #080d12;
-padding: 25px;
+background: #080808;
+padding: 22px 15px;
 text-align: center;
+border-bottom: 2px solid #d4a72c;
 }
 
-header h1 {
-color: #f5a623;
-font-size: 30px;
+.logo {
+font-size: 32px;
+font-weight: bold;
+color: #e4b83f;
 }
 
 header p {
 color: #ccc;
+font-size: 13px;
 }
 
 nav {
-background: #172b3a;
-padding: 15px;
+background: #191919;
+padding: 15px 5px;
 text-align: center;
 }
 
 nav a {
 color: white;
 text-decoration: none;
-margin: 10px;
+margin: 8px;
+font-size: 13px;
 font-weight: bold;
 }
 
 .hero {
-padding: 90px 20px;
+min-height: 450px;
+padding: 100px 20px;
 text-align: center;
-background: linear-gradient(135deg,#172b3a,#080d12);
+background:
+linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80');
+background-size: cover;
+background-position: center;
 }
 
-.hero h2 {
-font-size: 36px;
-color: #f5a623;
+.hero h1 {
+font-size: 38px;
+color: #e4b83f;
+margin-bottom: 15px;
 }
 
 .hero p {
 font-size: 18px;
-line-height: 1.6;
+margin-bottom: 25px;
 }
 
 .button {
 display: inline-block;
-background: #f5a623;
-color: #101820;
-padding: 15px 25px;
-border-radius: 6px;
+background: #d4a72c;
+color: black;
+padding: 13px 25px;
+border-radius: 5px;
 text-decoration: none;
 font-weight: bold;
-margin: 10px;
+margin: 5px;
 }
 
 section {
-padding: 45px 20px;
+padding: 55px 20px;
 text-align: center;
 }
 
 h2 {
-color: #f5a623;
+color: #e4b83f;
+font-size: 28px;
+margin-bottom: 25px;
+}
+
+.about {
+max-width: 850px;
+margin: auto;
+color: #ddd;
 }
 
 .services {
@@ -91,18 +111,24 @@ margin: auto;
 }
 
 .card {
-background: #1d3040;
+background: #1d1d1d;
 padding: 25px;
-border-radius: 10px;
+border: 1px solid #806321;
+border-radius: 8px;
 }
 
 .card h3 {
-color: #f5a623;
+color: #e4b83f;
+margin-bottom: 10px;
+}
+
+.card p {
+color: #ccc;
 }
 
 .gallery {
 display: grid;
-grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
 gap: 15px;
 max-width: 1000px;
 margin: auto;
@@ -110,108 +136,126 @@ margin: auto;
 
 .gallery img {
 width: 100%;
-height: 200px;
+height: 210px;
 object-fit: cover;
-border-radius: 10px;
+border-radius: 8px;
 }
 
 .contact {
-background: #172b3a;
+background: #191919;
+}
+
+.contact p {
+margin: 12px;
+color: #ddd;
 }
 
 footer {
-background: #080d12;
+background: #080808;
 padding: 25px;
 text-align: center;
 color: #aaa;
+font-size: 13px;
+border-top: 2px solid #d4a72c;
 }
 
+.whatsapp {
+position: fixed;
+bottom: 20px;
+right: 15px;
+background: #25d366;
+color: white;
+padding: 14px 18px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+}
 </style>
 </head>
 
 <body>
 
 <header>
-<h1>RELIABLE PANEL BEATERS</h1>
-<p>RPB | MUTARE ZIMBABWE</p>
+<div class="logo">RPB</div>
+<h2>RELIABLE PANEL BEATERS</h2>
+<p>Hobhouse | Mutare | Zimbabwe</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#gallery">Gallery</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>WELCOME TO RPB</h2>
-
-<p>
-Your trusted vehicle repair specialists in
-Hobhouse, Mutare, Zimbabwe.
-</p>
-
-<p>
-Professional workmanship. Quality service.
-Reliable results.
-</p>
-
-<a class="button" href="https://wa.me/263771966037">
-WHATSAPP US
-</a>
+<h1>WELCOME TO RPB</h1>
+<p>Professional Vehicle Panel Beating & Spray Painting</p>
+<p>Restoring Your Vehicle. Restoring Its Beauty.</p>
+<a href="#services" class="button">OUR SERVICES</a>
+<a href="#contact" class="button">CONTACT US</a>
 </div>
 
-<section id="services">
+<section id="about">
+<h2>ABOUT RPB</h2>
+<div class="about">
+<p>
+Reliable Panel Beaters (RPB) is a vehicle repair business
+based in Hobhouse, Mutare, Zimbabwe.
 
+We focus on vehicle body repairs, panel beating
+and spray painting.
+
+Our goal is to help restore damaged vehicles
+and bring back their appearance.
+</p>
+</div>
+</section>
+
+<section id="services">
 <h2>OUR SERVICES</h2>
 
 <div class="services">
 
 <div class="card">
 <h3>Panel Beating</h3>
-<p>Professional accident damage repair and vehicle body restoration.</p>
+<p>Vehicle body repairs and damaged panel restoration.</p>
 </div>
 
 <div class="card">
 <h3>Spray Painting</h3>
-<p>Quality vehicle painting and professional colour matching.</p>
+<p>Vehicle painting and body refinishing.</p>
+</div>
+
+<div class="card">
+<h3>Dent Repairs</h3>
+<p>Repairing dents and damaged vehicle bodywork.</p>
 </div>
 
 <div class="card">
 <h3>Vehicle Restoration</h3>
-<p>Restoring damaged vehicles to their original beauty.</p>
-</div>
-
-<div class="card">
-<h3>Body Repairs</h3>
-<p>Door, bumper, fender and other vehicle body repairs.</p>
+<p>Restoring damaged vehicle body panels and appearance.</p>
 </div>
 
 </div>
 </section>
 
 <section id="gallery">
-
 <h2>OUR WORK</h2>
-
-<p>Quality workmanship is our priority.</p>
 
 <div class="gallery">
 
-<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600" alt="Vehicle workshop">
+<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Vehicle repair">
 
-<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600" alt="Car repair">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Car">
 
-<img src="https://images.unsplash.com/photo-1632823471565-1ecdf5c7a5e5?w=600" alt="Vehicle">
+<img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=800&q=80" alt="Vehicle">
 
 </div>
-
-<p>More pictures of our actual repair work coming soon.</p>
-
 </section>
 
 <section class="contact" id="contact">
-
 <h2>CONTACT RPB</h2>
 
 <p><strong>Business:</strong> Reliable Panel Beaters (RPB)</p>
@@ -220,21 +264,20 @@ WHATSAPP US
 
 <p><strong>Phone:</strong> 0771966037</p>
 
-<a class="button" href="tel:0771966037">
-CALL US
-</a>
+<a href="tel:+263771966037" class="button">CALL US</a>
 
-<a class="button" href="https://wa.me/263771966037">
-CHAT ON WHATSAPP
-</a>
+<a href="https://wa.me/263771966037" class="button">WHATSAPP US</a>
 
 </section>
 
 <footer>
 <p>© 2026 Reliable Panel Beaters (RPB)</p>
 <p>Hobhouse, Mutare, Zimbabwe</p>
-<p>Quality Repairs You Can Trust.</p>
 </footer>
+
+<a class="whatsapp" href="https://wa.me/263771966037">
+WhatsApp
+</a>
 
 </body>
 </html>
